@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Agrivita Farms</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- HEADER & NAVIGATION -->
+    <header>
+        <nav>
+            <div class="logo" onclick="window.location.href='index.html'">
+                <div class="logo-icon">A</div>
+                <span>Agrivita</span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- PAGE HEADER -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Contact Us</h1>
+            <p>Get in Touch with Agrivita Farms</p>
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section class="contact section-padding">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h2>Get In Touch</h2>
+                    <p>Have questions about our products or services? We're here to help! Reach out to us through any of the channels below. Our team is ready to assist you.</p>
+                    
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <span class="contact-icon">📍</span>
+                            <div>
+                                <h3>Location</h3>
+                                <p>Nigeria</p>
+                                <p style="font-size: 0.9rem; color: #999;">Serving farmers across all states</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">📞</span>
+                            <div>
+                                <h3>Phone</h3>
+                                <p>+234 916 310 2258</p>
+                                <p style="font-size: 0.9rem; color: #999;">Available Mon-Sat, 8AM-6PM</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">💬</span>
+                            <div>
+                                <h3>WhatsApp</h3>
+                                <p>+234 916 310 2258</p>
+                                <p style="font-size: 0.9rem; color: #999;">Quick response guaranteed</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">✉️</span>
+                            <div>
+                                <h3>Email</h3>
+                                <p>info@agrivitafarms.com</p>
+                                <p style="font-size: 0.9rem; color: #999;">We respond within 24 hours</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">⏰</span>
+                            <div>
+                                <h3>Business Hours</h3>
+                                <p>Monday - Saturday: 8:00 AM - 6:00 PM</p>
+                                <p style="font-size: 0.9rem; color: #999;">Sunday: Closed</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">🚀</span>
+                            <div>
+                                <h3>Response Time</h3>
+                                <p>WhatsApp: Within 2 hours</p>
+                                <p style="font-size: 0.9rem; color: #999;">Email: Within 24 hours</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form-container">
+                    <h2>Send us a Message</h2>
+                    <form id="contactForm" onsubmit="handleFormSubmit(event)">
+                        <div class="form-group">
+                            <label for="name">Your Name *</label>
+                            <input type="text" id="name" placeholder="Enter your full name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone Number *</label>
+                            <input type="tel" id="phone" placeholder="Enter your phone number" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" placeholder="Enter your email address">
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Subject *</label>
+                            <select id="subject" required>
+                                <option value="" disabled selected>Select a subject</option>
+                                <option value="Seedlings Inquiry">Seedlings Inquiry</option>
+                                <option value="Livestock Inquiry">Livestock Inquiry</option>
+                                <option value="Farming Guidance">Farming Guidance</option>
+                                <option value="Bulk Order">Bulk Order</option>
+                                <option value="Partnership">Partnership Opportunity</option>
+                                <option value="Other">Other</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message *</label>
+                            <textarea id="message" rows="5" placeholder="Tell us about your inquiry..." required></textarea>
+                        </div>
+                        <button type="submit" class="cta-button">Send via WhatsApp</button>
+                    </form>
+                    <p style="font-size: 0.9rem; color: #666; margin-top: 1rem; text-align: center;">
+                        Your information will be sent securely via WhatsApp
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- INQUIRY TYPES SECTION -->
+    <section class="inquiry-types section-padding">
+        <div class="container">
+            <h2 class="section-title">Types of Inquiries We Handle</h2>
+            <div class="inquiry-grid">
+                <div class="inquiry-card">
+                    <h3>🌱 Product Inquiries</h3>
+                    <p>Ask about our seedlings, livestock, and other agricultural products. Get pricing, availability, and product specifications.</p>
+                </div>
+                <div class="inquiry-card">
+                    <h3>📋 Bulk Orders</h3>
+                    <p>Place large orders with special discounts. We handle commercial quantities and can provide customized packages.</p>
+                </div>
+                <div class="inquiry-card">
+                    <h3>📚 Farming Guidance</h3>
+                    <p>Get expert advice on crop selection, farming techniques, disease management, and livestock care.</p>
+                </div>
+                <div class="inquiry-card">
+                    <h3>🚚 Delivery & Logistics</h3>
+                    <p>Inquire about delivery options, shipping costs, and timelines to your location.</p>
+                </div>
+                <div class="inquiry-card">
+                    <h3>💼 Business Partnerships</h3>
+                    <p>Explore partnership opportunities, distribution agreements, and collaboration possibilities.</p>
+                </div>
+                <div class="inquiry-card">
+                    <h3>❓ General Questions</h3>
+                    <p>Any other questions? Our team is happy to help with any inquiries about Agrivita Farms.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- RESPONSE GUARANTEE SECTION -->
+    <section class="response-guarantee section-padding">
+        <div class="container">
+            <h2 class="section-title">Our Response Guarantee</h2>
+            <div class="guarantee-grid">
+                <div class="guarantee-item">
+                    <div class="guarantee-icon">⚡</div>
+                    <h3>Fast Response</h3>
+                    <p>We respond to all inquiries within 2-24 hours depending on the channel you use.</p>
+                </div>
+                <div class="guarantee-item">
+                    <div class="guarantee-icon">🎯</div>
+                    <h3>Accurate Information</h3>
+                    <p>All information provided is accurate and up-to-date with current pricing and availability.</p>
+                </div>
+                <div class="guarantee-item">
+                    <div class="guarantee-icon">🤝</div>
+                    <h3>Professional Service</h3>
+                    <p>Our team provides courteous, professional, and helpful service to all customers.</p>
+                </div>
+                <div class="guarantee-item">
+                    <div class="guarantee-icon">✅</div>
+                    <h3>Solution-Oriented</h3>
+                    <p>We focus on finding solutions that meet your specific needs and requirements.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ SECTION -->
+    <section class="contact-faq section-padding">
+        <div class="container">
+            <h2 class="section-title">Common Questions</h2>
+            <div class="faq-grid">
+                <div class="faq-item">
+                    <h3>How do I place an order?</h3>
+                    <p>You can place an order by filling out the contact form above, calling us, or sending a WhatsApp message. Our team will confirm availability and pricing.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>What are your payment methods?</h3>
+                    <p>We accept bank transfers, mobile money, and cash on delivery. For bulk orders, we offer flexible payment terms.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>How long does delivery take?</h3>
+                    <p>Delivery typically takes 3-7 days depending on your location. We provide tracking information for all orders.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>Do you offer training?</h3>
+                    <p>Yes! We provide free consultation and guidance on farming practices, crop management, and livestock care.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>What if I have issues with my order?</h3>
+                    <p>Contact us immediately. We guarantee replacement of any defective products at no additional cost.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>Can I visit your farm?</h3>
+                    <p>Yes! We welcome farm visits. Please contact us to schedule a visit at your convenience.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <div class="logo">
+                        <div class="logo-icon">A</div>
+                        <span>Agrivita</span>
+                    </div>
+                    <p>Your trusted partner in modern agriculture. Providing the best seedlings and livestock for your farming success.</p>
+                </div>
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="products.html">Our Products</a></li>
+                        <li><a href="services.html">Our Services</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h3>Contact Info</h3>
+                    <p>📍 Nigeria</p>
+                    <p>📞 +234 916 310 2258</p>
+                    <p>✉️ info@agrivitafarms.com</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Agrivita Farms. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
