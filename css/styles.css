@@ -1,4 +1,4 @@
-/* ===== GENERAL STYLES ===== */
+
 * {
     margin: 0;
     padding: 0;
@@ -49,7 +49,6 @@ body {
     border-radius: 2px;
 }
 
-/* ===== HEADER & NAVIGATION ===== */
 header {
     background: #1a472a;
     padding: 1rem 0;
@@ -121,7 +120,6 @@ nav {
     border-radius: 2px;
 }
 
-/* ===== HERO SECTION ===== */
 .hero {
     height: 80vh;
     background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('../images/hero-banner.png');
@@ -192,7 +190,6 @@ nav {
     color: #1a472a;
 }
 
-/* ===== PAGE HEADER ===== */
 .page-header {
     background: #1a472a;
     padding: 60px 0;
@@ -206,7 +203,6 @@ nav {
     margin-bottom: 0.5rem;
 }
 
-/* ===== FEATURES SECTION ===== */
 .features-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
@@ -238,7 +234,6 @@ nav {
     color: #1a472a;
 }
 
-/* ===== ABOUT SECTION ===== */
 .about-grid {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -307,7 +302,6 @@ nav {
     color: #666;
 }
 
-/* ===== TESTIMONIALS SECTION ===== */
 .testimonials-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
@@ -346,7 +340,6 @@ nav {
     color: #999;
 }
 
-/* ===== HOW IT WORKS SECTION ===== */
 .steps-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
@@ -381,7 +374,6 @@ nav {
     margin-bottom: 1rem;
 }
 
-/* ===== FAQ SECTION ===== */
 .faq-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
@@ -400,7 +392,6 @@ nav {
     margin-bottom: 1rem;
 }
 
-/* ===== CTA SECTION ===== */
 .cta-section {
     background: linear-gradient(135deg, #1a472a 0%, #2d5a3d 100%);
     color: #fff;
@@ -422,7 +413,6 @@ nav {
     margin-right: auto;
 }
 
-/* ===== TIMELINE SECTION ===== */
 .timeline {
     position: relative;
     padding: 2rem 0;
@@ -482,7 +472,6 @@ nav {
     margin-bottom: 1rem;
 }
 
-/* ===== VALUES SECTION ===== */
 .values-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
@@ -507,7 +496,6 @@ nav {
     margin-bottom: 1rem;
 }
 
-/* ===== TEAM SECTION ===== */
 .team-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
@@ -546,7 +534,6 @@ nav {
     font-size: 0.9rem;
 }
 
-/* ===== CERTIFICATIONS SECTION ===== */
 .certifications-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
@@ -572,7 +559,6 @@ nav {
     margin-bottom: 0.5rem;
 }
 
-/* ===== PRODUCTS SECTION ===== */
 .products-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
@@ -640,7 +626,6 @@ nav {
     margin: 0.5rem 0;
 }
 
-/* ===== CATEGORY SECTION ===== */
 .category-section {
     margin-bottom: 4rem;
 }
@@ -669,7 +654,6 @@ nav {
     margin-bottom: 0.5rem;
 }
 
-/* ===== QUALITY SECTION ===== */
 .quality-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
@@ -693,7 +677,6 @@ nav {
     margin-bottom: 1rem;
 }
 
-/* ===== PRICING SECTION ===== */
 .pricing-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
@@ -728,7 +711,6 @@ nav {
     padding: 0.5rem 0;
 }
 
-/* ===== SERVICES SECTION ===== */
 .services-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
@@ -766,7 +748,6 @@ nav {
     color: #1a472a;
 }
 
-/* ===== DETAILED SERVICES ===== */
 .detailed-services {
     background: #f9f9f9;
 }
@@ -816,7 +797,6 @@ nav {
     font-weight: bold;
 }
 
-/* ===== SERVICE PACKAGES ===== */
 .packages-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
@@ -851,7 +831,6 @@ nav {
     padding: 0.5rem 0;
 }
 
-/* ===== BENEFITS SECTION ===== */
 .benefits-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
@@ -875,7 +854,6 @@ nav {
     margin-bottom: 1rem;
 }
 
-/* ===== GALLERY SECTION ===== */
 .gallery-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
@@ -916,7 +894,6 @@ nav {
     opacity: 1;
 }
 
-/* ===== GALLERY CATEGORIES ===== */
 .categories-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
@@ -935,7 +912,6 @@ nav {
     margin-bottom: 1rem;
 }
 
-/* ===== BEFORE & AFTER / STORIES ===== */
 .stories-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
@@ -964,7 +940,6 @@ nav {
     margin-top: 1rem;
 }
 
-/* ===== CONTACT SECTION ===== */
 .contact-grid {
     display: grid;
     grid-template-columns: 1fr 1.5fr;
@@ -1022,7 +997,6 @@ nav {
     resize: vertical;
 }
 
-/* ===== INQUIRY TYPES ===== */
 .inquiry-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
@@ -1041,7 +1015,6 @@ nav {
     margin-bottom: 1rem;
 }
 
-/* ===== RESPONSE GUARANTEE ===== */
 .guarantee-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
@@ -1066,7 +1039,6 @@ nav {
     margin-bottom: 1rem;
 }
 
-/* ===== FOOTER ===== */
 footer {
     background: #111;
     color: #ccc;
@@ -1118,7 +1090,6 @@ footer {
     font-size: 0.9rem;
 }
 
-/* ===== RESPONSIVENESS ===== */
 @media (max-width: 992px) {
     .about-grid, .contact-grid, .footer-grid, .service-detail {
         grid-template-columns: 1fr;

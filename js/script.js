@@ -1,4 +1,3 @@
-// Mobile Menu Toggle
 const hamburger = document.getElementById('hamburger');
 const navMenu = document.getElementById('navMenu');
 
@@ -8,7 +7,6 @@ if (hamburger) {
     });
 }
 
-// Close menu when a link is clicked (for single page behavior if any)
 document.querySelectorAll('.nav-menu a').forEach(link => {
     link.addEventListener('click', () => {
         if (navMenu) {
@@ -17,7 +15,6 @@ document.querySelectorAll('.nav-menu a').forEach(link => {
     });
 });
 
-// Handle Form Submission with WhatsApp
 function handleFormSubmit(event) {
     event.preventDefault();
 
@@ -26,26 +23,16 @@ function handleFormSubmit(event) {
     const email = document.getElementById('email').value;
     const subject = document.getElementById('subject').value;
     const message = document.getElementById('message').value;
-
-    // Format the message for WhatsApp
     const whatsappMessage = `Hello Agrivita Farms,\n\nI am ${name} and I would like to inquire about:\n\n*Subject:* ${subject}\n\n*Message:* ${message}\n\n*My Contact:*\nPhone: ${phone}\nEmail: ${email || 'Not provided'}\n\nPlease get back to me at your earliest convenience.\n\nThank you!`;
 
-    // Encode the message for URL
     const encodedMessage = encodeURIComponent(whatsappMessage);
-
-    // WhatsApp API link
     const whatsappLink = `https://wa.me/2349163102258?text=${encodedMessage}`;
-
-    // Open WhatsApp
     window.open(whatsappLink, '_blank');
 
-    // Reset form
     document.getElementById('contactForm').reset();
     
     alert('Thank you! You are being redirected to WhatsApp to send your message.');
 }
-
-// Simple scroll animation for reveal on scroll (optional improvement)
 window.addEventListener('scroll', () => {
     const reveals = document.querySelectorAll('.product-card, .service-card, .stat-card');
     
@@ -61,7 +48,6 @@ window.addEventListener('scroll', () => {
     });
 });
 
-// Initialize styles for scroll animation
 document.addEventListener('DOMContentLoaded', () => {
     const reveals = document.querySelectorAll('.product-card, .service-card, .stat-card');
     reveals.forEach(reveal => {
